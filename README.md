@@ -107,8 +107,6 @@ The backlog gave me a single view of the project scope and showed which skills d
 
 ## 7. Sprint Backlog Evidence
 
-> **ADD SCREENSHOT:** Save your sprint backlog (for example, from Trello) as `Backlog/Evidence/sprint-backlog.png`, then delete this note.
-
 ![Sprint backlog](Backlog/Evidence/sprint-backlog.png)
 ![Sprint backlog](Backlog/Evidence/sprint-backlog1.png)
 ![Sprint backlog](Backlog/Evidence/sprint-backlog2.png)
