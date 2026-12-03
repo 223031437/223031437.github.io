@@ -183,6 +183,10 @@ The logbook shows my growth from revising basic SQL to completing and presenting
 
 ---
 
+![Dashboard](Backlog/Evidence/Dash.png)
+
+---
+
 # MBALI HLABA
 
 
