@@ -1,4 +1,4 @@
-# Agile Portfolio: SQL Server Health Dashboard
+# Agile Portfolio
 
 **Mbali Hlaba**
 
@@ -6,15 +6,15 @@
 
 ## 1. Agile Team Charter Evidence
 
-![Agile Team Charter, page 1](charter-1.png.png)
+![Agile Team Charter, page 1](evidence/charter-1.png)
 
-![Agile Team Charter, page 2](charter-2.png.png)
+![Agile Team Charter, page 2](evidence/charter-2.png)
 
-![Agile Team Charter, page 3](charter-3.png.png)
+![Agile Team Charter, page 3](evidence/charter-3.png)
 
-![Agile Team Charter, page 4](charter-4.png.png)
+![Agile Team Charter, page 4](evidence/charter-4.png)
 
-![Agile Team Charter, page 5](charter-5.png.png)
+![Agile Team Charter, page 5](evidence/charter-5.png)
 
 ---
 
