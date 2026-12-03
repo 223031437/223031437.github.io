@@ -1,28 +1,21 @@
 # Reflection on Writing an Agile Logbook
-
-## Introduction
-
-Writing an Agile Logbook throughout this project was an important part of tracking my progress, organizing my work, and reflecting on what I learned. The purpose of the logbook was to record the tasks I completed, the activities I planned to work on next, and the challenges or risks I encountered during the development of the **SQL Server Health Dashboard**. By updating it regularly, I could monitor my progress and ensure that I remained focused on achieving the project's objectives.
-
-## Learning and Preparation Phase
-
-During September, the logbook helped me track my learning and preparation for the project. I recorded my progress in learning:
-
-- SQL Queries
-- Transact-SQL (T-SQL)
-- Database Administration
-- Backup and Recovery
-- Performance Monitoring
-- Query Optimization
-
-The logbook also helped me identify areas where I needed additional practice, including:
-
-- Understanding complex joins
-- Interpreting execution plans
-- Troubleshooting blocking sessions
-
-This allowed me to recognize my weaknesses and plan activities to improve my technical skills.
-
-## Development and Implementation Phase
-
-In October, the logbook became particularly useful as I moved from planning and learning to implementing the **SQL Server Health Dashboard*
+ 
+### Situation
+ 
+From September to October 2026, I was learning new DBA concepts and building the dashboard. I faced challenges such as complex joins, hard-to-read performance metrics, dependency configuration and limited historical data.
+ 
+### Task
+ 
+I needed to track my daily progress, plan my next steps and raise blockers early, as agreed in my team charter.
+ 
+### Action
+ 
+- I answered the three standup questions: what I completed, what I planned next and what my impediments were.
+- In September I recorded my learning in SQL, T-SQL, security, backups, SQL Server Agent and performance monitoring, and then designed the dashboard architecture.
+- From 29 September I recorded the build: the Spring Boot backend, monitoring APIs, the user interface, testing and defect fixes.
+ 
+### Result
+ 
+The logbook shows my growth from revising basic SQL to completing and presenting the SQL Server Health Dashboard on 16 October 2026. It also made repeated challenges easy to see. I learned that honest daily notes improve planning and accountability. Next time I would also record how and when each impediment was resolved.
+ 
+---
