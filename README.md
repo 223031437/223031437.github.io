@@ -1,4 +1,4 @@
-# Agile Portfolio
+# Agile Portfolio: SQL Server Health Dashboard
 
 **Mbali Hlaba**
 
@@ -6,15 +6,15 @@
 
 ## 1. Agile Team Charter Evidence
 
-![Agile Team Charter, page 1](evidence/charter-1.png)
+![Agile Team Charter, page 1](Agile%20Team%20Charter/Evidence/charter-1.png)
 
-![Agile Team Charter, page 2](evidence/charter-2.png)
+![Agile Team Charter, page 2](Agile%20Team%20Charter/Evidence/charter-2.png)
 
-![Agile Team Charter, page 3](evidence/charter-3.png)
+![Agile Team Charter, page 3](Agile%20Team%20Charter/Evidence/charter-3.png)
 
-![Agile Team Charter, page 4](evidence/charter-4.png)
+![Agile Team Charter, page 4](Agile%20Team%20Charter/Evidence/charter-4.png)
 
-![Agile Team Charter, page 5](evidence/charter-5.png)
+![Agile Team Charter, page 5](Agile%20Team%20Charter/Evidence/charter-5.png)
 
 ---
 
@@ -43,15 +43,15 @@ The charter gave me one reference point for what the dashboard had to monitor an
 
 ## 3. User Stories and Tasks Evidence
 
-![User Stories and Tasks, page 1](evidence/user-stories-1.png)
+![User Stories and Tasks, page 1](User%20Stories%20and%20Tasks/Evidence/user-stories-1.png)
 
-![User Stories and Tasks, page 2](evidence/user-stories-2.png)
+![User Stories and Tasks, page 2](User%20Stories%20and%20Tasks/Evidence/user-stories-2.png)
 
-![User Stories and Tasks, page 3](evidence/user-stories-3.png)
+![User Stories and Tasks, page 3](User%20Stories%20and%20Tasks/Evidence/user-stories-3.png)
 
-![User Stories and Tasks, page 4](evidence/user-stories-4.png)
+![User Stories and Tasks, page 4](User%20Stories%20and%20Tasks/Evidence/user-stories-4.png)
 
-![User Stories and Tasks, page 5](evidence/user-stories-5.png)
+![User Stories and Tasks, page 5](User%20Stories%20and%20Tasks/Evidence/user-stories-5.png)
 
 ---
 
@@ -101,15 +101,15 @@ The backlog gave me a single view of the project scope and showed which skills d
 
 ## 6. Product Backlog Evidence
 
-![Product backlog task board](evidence/product-backlog-1.png)
+![Product backlog task board](Backlog/Evidence/product-backlog-1.png)
 
 ---
 
 ## 7. Sprint Backlog Evidence
 
-> **ADD SCREENSHOT:** Save your sprint backlog (for example, from Trello) as `evidence/sprint-backlog.png`, then delete this note.
+> **ADD SCREENSHOT:** Save your sprint backlog (for example, from Trello) as `Backlog/Evidence/sprint-backlog.png`, then delete this note.
 
-![Sprint backlog](evidence/sprint-backlog.png)
+![Sprint backlog](Backlog/Evidence/sprint-backlog.png)
 
 ---
 
@@ -139,25 +139,25 @@ Working in small stages made the project manageable and led to a finalised dashb
 
 ### September 2026
 
-![September logbook, page 1](evidence/logbook-september-1.png)
+![September logbook, page 1](Agile%20Logbook/Evidence/logbook-september-1.png)
 
-![September logbook, page 2](evidence/logbook-september-2.png)
+![September logbook, page 2](Agile%20Logbook/Evidence/logbook-september-2.png)
 
-![September logbook, page 3](evidence/logbook-september-3.png)
+![September logbook, page 3](Agile%20Logbook/Evidence/logbook-september-3.png)
 
-![September logbook, page 4](evidence/logbook-september-4.png)
+![September logbook, page 4](Agile%20Logbook/Evidence/logbook-september-4.png)
 
-![September logbook, page 5](evidence/logbook-september-5.png)
+![September logbook, page 5](Agile%20Logbook/Evidence/logbook-september-5.png)
 
 ### October 2026
 
-![October logbook, page 1](evidence/logbook-october-1.png)
+![October logbook, page 1](Agile%20Logbook/Evidence/logbook-october-1.png)
 
-![October logbook, page 2](evidence/logbook-october-2.png)
+![October logbook, page 2](Agile%20Logbook/Evidence/logbook-october-2.png)
 
-![October logbook, page 3](evidence/logbook-october-3.png)
+![October logbook, page 3](Agile%20Logbook/Evidence/logbook-october-3.png)
 
-![October logbook, page 4](evidence/logbook-october-4.png)
+![October logbook, page 4](Agile%20Logbook/Evidence/logbook-october-4.png)
 
 ---
 
